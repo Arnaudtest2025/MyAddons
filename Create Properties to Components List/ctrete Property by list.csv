@@ -1,0 +1,5 @@
+Name,Type,Value,Rebuild,Update simulation
+Property1,Real,5.23,True,False
+Property2,Integer,11,FALSE,TRUE
+Property3,Boolean,TRUE,TRUE,FALSE
+Property4,String,A001,FALSE,TRUE
