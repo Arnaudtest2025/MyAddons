@@ -1,0 +1,26 @@
+Component,Calls,Time
+MT_RobotManager_v4,5161,0.797000000004
+GenericRobot,6375,0.718999999996
+Process_ProLathe,22320,0.292
+Process_ProMill,8124,0.0859999999984
+Wheel Feeder,14092,0.0209999999979
+MachineTendingInlet,1383,0.0199999999986
+ProcessMachine_FlipTable,1612,0.0180000000018
+Straight Convyor #2,2876,0.00300000000061
+MachineTendingOutlet,1091,0.00200000000041
+Straight Convyor #3,723,0.0019999999995
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+MachineTending layout,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+Industrial Camera with frame,0,0.0
+Control Enclosure,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+VC Motorcycle Wheel,0,0.0
+SimpleGripper,0,0.0
